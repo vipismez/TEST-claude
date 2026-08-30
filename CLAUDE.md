@@ -20,4 +20,4 @@ python3 demo.py   # IDE 联动演示脚本
 - `main.py` 是唯一入口。README 约定：后续功能直接加到 `main.py`，或用 Claude Code 扩展。
 - `requirements.txt` 目前为空，新增依赖时在此记录并通过 `pip install -r requirements.txt` 安装。
 - 代码注释与文档使用中文，与 README 保持一致。
-- 本目录是 git 仓库（2026-08-30 `git init`，默认分支 `master`，尚无提交）。`.gitignore` 已忽略 `__pycache__/`、`*.pyc`、`.venv/`、`venv/`。
+- 本目录是 git 仓库（2026-08-30 `git init`，已推送 GitHub，分支改名 `main`）。`.gitignore` 已忽略 `__pycache__/`、`*.pyc`、`.venv/`、`venv/`。
